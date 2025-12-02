@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClipDrop - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1>My ClipDrop</h1>
+            <button id="logout-btn">Logout</button>
+        </header>
+
+        <div class="creation-tabs">
+            <button class="tab-btn active" data-tab="text">Text</button>
+            <button class="tab-btn" data-tab="url">URL</button>
+            <button class="tab-btn" data-tab="file">File</button>
+        </div>
+
+        <div class="creation-content">
+            <div id="text-creator" class="creator-panel active">
+                <textarea id="text-input" placeholder="Paste your text here..."></textarea>
+                <button id="save-text-btn">Save Text</button>
+            </div>
+            <div id="url-creator" class="creator-panel">
+                <input type="url" id="url-input" placeholder="https://example.com">
+                <button id="save-url-btn">Save URL</button>
+            </div>
+            <div id="file-creator" class="creator-panel">
+                <input type="file" id="file-input">
+                <button id="upload-file-btn">Upload File</button>
+                <div id="upload-progress" style="display: none;">Uploading...</div>
+            </div>
+        </div>
+
+        <hr>
+
+        <h2>My Items</h2>
+        <div id="items-grid" class="items-grid"></div>
+    </div>
+    
+    <div id="log-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Action Logs</h2>
+            <div id="log-details"></div>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
