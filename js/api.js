@@ -1,5 +1,5 @@
 // js/api.js
-const API_BASE_URL = 'https://clipdrop-backend.dujing0814.workers.dev'; // <== IMPORTANT: We will replace this later.
+const API_BASE_URL = 'clipdrop-backend.dujing0814.workers.dev'; // <== IMPORTANT: We will replace this later.
 
 const api = {
     getToken: () => localStorage.getItem('clipdrop_token'),
